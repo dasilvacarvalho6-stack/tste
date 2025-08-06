@@ -1,0 +1,16 @@
+{
+    "hoje": {
+        "Campeonato Brasileiro": [
+            {"timeA": "Flamengo", "timeB": "Palmeiras", "oddA": 2.1, "oddEmpate": 3.2, "oddB": 2.9},
+            {"timeA": "Corinthians", "timeB": "São Paulo", "oddA": 2.3, "oddEmpate": 3.1, "oddB": 3.0}
+        ],
+        "Premier League": [
+            {"timeA": "Arsenal", "timeB": "Chelsea", "oddA": 1.9, "oddEmpate": 3.5, "oddB": 3.4}
+        ]
+    },
+    "amanha": {
+        "La Liga": [
+            {"timeA": "Real Madrid", "timeB": "Barcelona", "oddA": 2.2, "oddEmpate": 3.3, "oddB": 3.1}
+        ]
+    }
+}

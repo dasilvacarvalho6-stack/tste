@@ -1,0 +1,28 @@
+[
+  {
+    "dia": "Hoje",
+    "liga": "Brasileirão",
+    "timeA": "Flamengo",
+    "timeB": "Palmeiras",
+    "odds": [
+      { "mercado": "1", "valor": 2.1 },
+      { "mercado": "X", "valor": 3.2 },
+      { "mercado": "2", "valor": 2.9 },
+      { "mercado": "Ambas Marcam", "valor": 1.8 },
+      { "mercado": "Mais de 2.5", "valor": 2.0 }
+    ]
+  },
+  {
+    "dia": "Hoje",
+    "liga": "Premier League",
+    "timeA": "Chelsea",
+    "timeB": "Arsenal",
+    "odds": [
+      { "mercado": "1", "valor": 2.5 },
+      { "mercado": "X", "valor": 3.1 },
+      { "mercado": "2", "valor": 2.4 },
+      { "mercado": "Ambas Marcam", "valor": 1.9 },
+      { "mercado": "Mais de 2.5", "valor": 1.95 }
+    ]
+  }
+]

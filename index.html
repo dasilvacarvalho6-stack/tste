@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApostaMáxima - Sua Casa de Apostas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>ApostaMáxima</h1>
+    <nav>
+      <ul id="dias-semana"></ul>
+    </nav>
+  </header>
+
+  <main>
+    <aside id="ligas-container"></aside>
+    <section id="jogos-container"></section>
+    <aside id="boletim">
+      <h2>Boletim de Aposta</h2>
+      <ul id="selecoes"></ul>
+      <input type="number" id="valor-aposta" placeholder="Valor da aposta" />
+      <p>Total: R$ <span id="total-retorno">0.00</span></p>
+      <button onclick="finalizarAposta()">Finalizar Aposta</button>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

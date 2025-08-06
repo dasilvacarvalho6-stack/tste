@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: white;
+}
+
+header {
+  background-color: #d60000;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+nav ul li {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  background-color: #2b2b2b;
+  border-radius: 5px;
+}
+
+main {
+  display: flex;
+}
+
+#ligas-container {
+  width: 15%;
+  background-color: #1e1e1e;
+  padding: 1rem;
+}
+
+#jogos-container {
+  width: 60%;
+  padding: 1rem;
+}
+
+#boletim {
+  width: 25%;
+  background-color: #1e1e1e;
+  padding: 1rem;
+}
+
+button {
+  background-color: #d60000;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  width: 100%;
+}
